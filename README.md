@@ -60,3 +60,16 @@ You can start running SQL command on the terminal.
 <p>Tips: try <code>.schema</code> to see a list of CREATE TABLE commands for the db.</p>
 
 <p> If you want to go back to tthe original state of db, there is a <code>dump</code> called shiptivity.dump that you can run to restore the data to its unchanged state.
+
+
+## Task 3 deliverables
+
+This fork contains the completed analytics work:
+
+- [SQL queries](answer.sql) for daily active users, before/after averages, and status changes by card.
+- [Analysis and product recommendations](ANALYSIS.md).
+- [Daily DAU chart](dau_before_after.svg) and [card status-change chart](card_status_changes_top20.svg).
+- [Daily DAU data](dau_daily.csv) and [status changes by card](card_status_changes.csv).
+
+### Key result
+Average daily active users were 3.35 before the 2018-06-02 Kanban release and 11.79 on/after it (251.7% higher). This is an observational before/after comparison, not proof of causation.
